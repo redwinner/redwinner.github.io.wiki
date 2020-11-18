@@ -1,9 +1,11 @@
 
 ## Demo参数列表详解
 
-https://redwinner.github.io/brtc/brtc.html
+https://redwinner.github.io/brtc/brtc.html?roomname=8888&userid=123456789
 
-* |请求参数名 | 含义 | 默认值|
+
+
+# |请求参数名 | 含义 | 默认值|
 
 * |roomname | 房间名 | '8888'|
 * |appid | AppID 值 | ''|
