@@ -4,6 +4,7 @@
 https://redwinner.github.io/brtc/brtc.html
 
 |请求参数名 | 含义 | 默认值|
+
 |roomname | 房间名 | '8888'|
 |appid | AppID 值 | ''|
 |userid | 用户ID号 | 随机值|
