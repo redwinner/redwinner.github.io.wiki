@@ -33,6 +33,7 @@ https://redwinner.github.io/brtc/brtc.html?roomname=8888&userid=123456789
 * |mediaserverdn | 指定媒体服务器DNS |  
 * |no_showspinner | 不显示视频加载进度 |  
 * |bitrate | 设置视频码率 |  
+* |audiobitrate | 设置音频码率 |  
 * |textroom | 文本聊天模式 |  
 * |no_mirrorlocalvideo | 不镜像本地视频 |  
 * |reportmonitordata | 上报监控数据 |  
