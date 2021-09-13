@@ -38,6 +38,6 @@ https://redwinner.github.io/brtc/brtc.html?roomname=8888&userid=123456789
 * |no_mirrorlocalvideo | 不镜像本地视频 |  
 * |reportmonitordata | 上报监控数据 |  
 * |dynamicvideoview | 动态创建videoview |  
-* |log | 打开log |  
-* |test | 打开测试开关, 会加载vConsole, 用于手机调试等环境 |  
+ |log | 打开log |  
+ |test | 打开测试开关, 会加载vConsole, 用于手机调试等环境 |  
 
