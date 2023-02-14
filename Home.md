@@ -7,8 +7,8 @@ https://redwinner.github.io/brtc/brtc.html?roomname=8888&userid=123456789
 
 # |请求参数名 | 缩写 | 含义 | 默认值|
 
-* |roomname | r | 房间名 | '8888'|
-* |appid | a | AppID 值 | ''|
+|roomname | r | 房间名 | '8888'|
+|appid | a | AppID 值 | ''|
 * |userid | u | 用户ID号 | 随机值|
 * |displayname | d | 用户显示名称 | 
 * |token | t | token串 | 对于开启了CA的appid 需要token|
